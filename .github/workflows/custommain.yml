@@ -22,9 +22,9 @@ jobs:
       - name: python code test
         run: |
           pytest
-      - name: python pylink
+      - name: python pylint
         run: |
-          pylint run.py
-
+          pylint $(git ls-files '*.py')
 
       
+
